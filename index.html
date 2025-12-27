@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Chat UI</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-sky-100 h-screen">
+
+<div class="flex h-full">
+
+  <!-- LEFT PANEL -->
+  <div class="w-1/3 bg-white border-r border-sky-200 flex flex-col">
+
+    <!-- Search -->
+    <div class="p-3 bg-[#075e54]">
+      <input
+        type="text"
+        placeholder="Search"
+        class="w-full px-4 py-2 rounded-full focus:outline-none bg-sky-100"
+      />
+    </div>
+
+    <!-- Contact Names -->
+    <div class="flex-1 overflow-y-auto">
+
+      <div class="flex items-center gap-3 p-4 bg-sky-200 cursor-pointer">
+        <img src="https://i.pravatar.cc/40?img=1" class="rounded-full">
+        <h3 class="font-semibold">Akash</h3>
+      </div>
+
+      <div class="flex items-center gap-3 p-4 hover:bg-sky-100 cursor-pointer">
+        <img src="https://i.pravatar.cc/40?img=12" class="rounded-full">
+        <h3 class="font-semibold">Surendar</h3>
+      </div>
+
+      <div class="flex items-center gap-3 p-4 hover:bg-sky-100 cursor-pointer">
+        <img src="https://i.pravatar.cc/40?img=3" class="rounded-full">
+        <h3 class="font-semibold">Bharathi</h3>
+      </div>
+
+      <div class="flex items-center gap-3 p-4 hover:bg-sky-100 cursor-pointer">
+        <img src="https://i.pravatar.cc/40?img=14" class="rounded-full">
+        <h3 class="font-semibold">Naveen</h3>
+      </div>
+
+      <div class="flex items-center gap-3 p-4 hover:bg-sky-100 cursor-pointer">
+        <img src="https://i.pravatar.cc/40?img=61" class="rounded-full">
+        <h3 class="font-semibold">Inba</h3>
+      </div>
+
+      <div class="flex items-center gap-3 p-4 hover:bg-sky-100 cursor-pointer">
+        <img src="https://i.pravatar.cc/40?img=7" class="rounded-full">
+        <h3 class="font-semibold">Mohan</h3>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- RIGHT CHAT PANEL -->
+  <div class="flex-1 flex flex-col bg-sky-100">
+
+    <!-- Chat Header -->
+    <div class="bg-[#075f54] p-4 text-white flex items-center gap-3">
+      <img src="https://i.pravatar.cc/40?img=1" class="rounded-full">
+      <h3 class="font-semibold">Akash</h3>
+    </div>
+
+    <!-- Messages -->
+    <div class="flex-1 p-4 space-y-3 overflow-y-auto">
+
+      <div class="flex">
+        <div class="bg-white px-4 py-2 rounded-lg max-w-xs shadow">
+          Hi 👋
+        </div>
+      </div>
+
+      <div class="flex justify-end">
+        <div class="bg-sky-300 px-4 py-2 rounded-lg max-w-xs shadow">
+          Hello 😊
+        </div>
+      </div>
+
+      <div class="flex">
+        <div class="bg-white px-4 py-2 rounded-lg max-w-xs shadow">
+          How are you?
+        </div>
+      </div>
+
+      <div class="flex justify-end">
+        <div class="bg-sky-300 px-4 py-2 rounded-lg max-w-xs shadow">
+          Fine 👍
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Input -->
+    <div class="bg-sky-200 p-3 flex gap-2">
+      <input
+        type="text"
+        placeholder="Type a message"
+        class="flex-1 px-4 py-2 rounded-full focus:outline-none bg-white"
+      />
+      <button class="bg-[#075e54] text-white px-4 py-2 rounded-full">
+        Send
+      </button>
+    </div>
+
+  </div>
+
+</div>
+
+</body>
+</html>
